@@ -1,0 +1,5 @@
+mdtraj>=1.9.7
+MDAnalysis>=2.0
+numpy>=1.21
+matplotlib>=3.5
+scikit-learn>=1.0

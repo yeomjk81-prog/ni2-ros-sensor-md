@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Ni2+ ROS Sensor Protein — Three-State MD Simulation Analysis"
+type: software
+authors:
+  - family-names: "[Last Name]"
+    given-names: "[First Name]"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "1.0.0"
+date-released: "2026-02-26"
+license: MIT
+repository-code: "https://github.com/[username]/ni2-ros-sensor-md"
+keywords:
+  - molecular dynamics
+  - nickel sensor
+  - reactive oxygen species
+  - conformational change
+  - protein design
+# preferred-citation:
+#   type: article
+#   authors:
+#     - family-names: "[Last Name]"
+#       given-names: "[First Name]"
+#   title: "[Paper Title]"
+#   journal: "[Journal Name]"
+#   year: 2026
+#   doi: "10.xxxx/xxxxxxx"
